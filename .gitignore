@@ -1,0 +1,63 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform Variables
+*.auto.tfvars
+terraform.tfvars
+
+# Sensitive Files
+*.pem
+*.key
+*.p12
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Backup Files
+*.bak
+*.backup
+
+# Temporary Files
+tmp/
+temp/
+
+# Prometheus Data
+prometheus/data/
+
+# Grafana Data
+grafana/data/
+
+# AWS Credentials
+.aws/
+
+# Local Scripts Output
+output/
